@@ -1,0 +1,995 @@
+Bloodborne� | entry=0xa0 | image=91,042,036 bytes
+686 imported symbols; 235,000 relocations; 42 required modules
+Unavailable non-loadable metadata headers: [9]; not a byte-exact ELF reconstruction
+Output: C:\Users\AQUA2\Desktop\Bloodborne-Windows\bbport-windows\out
+libc _init_env verified RET: True
+Linked native libc: base=0x56e0000, 202 fallback exports, TLS=1184 bytes; eboot TLS=1872 bytes, fs->gs patched=17127
+Linked modules: libc.prx@0x56e0000, libSceFios2.prx@0x57c0000; 238 native bindings, 524 imports left to the host runtime, fs->gs patched=17127
+AppContent profile: SKU=full (probe setting), user params=[13, 0, 0, 0], mounted add-ons=0
+Output 1280x720: scene 1280x720, direct memory 9152 MiB (live_resolution=1: live changes)
+Patches: scene 1280x720; UI 1920x1080
+Patches: FPS preset 30; 67 writes from ['Model LOD 1 (Lower)']
+Co-op: CUSA03173, NP communication id NPWR05818_00
+Settings: C:\Users\AQUA2\Desktop\Bloodborne-Windows\bbport-windows\bbport.ini
+GPU [Render.Vulkan] <Error> vk_platform.cpp:249 operator(): Requested layer VK_LAYER_KHRONOS_validation is not available
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_AMD_shader_explicit_vertex_parameter unavailable.
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_EXT_shader_stencil_export unavailable.
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_AMD_shader_image_load_store_lod unavailable.
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_AMD_gcn_shader unavailable.
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_AMD_shader_trinary_minmax unavailable.
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_AMD_mixed_attachment_samples unavailable.
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:252 operator(): Extension VK_EXT_shader_atomic_float2 unavailable.
+DLSS: ready
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=1, number_format=9 is not fully supported (vk_format=R8Srgb, missing features={ ColorAttachment })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=3, number_format=9 is not fully supported (vk_format=R8G8Srgb, missing features={ SampledImage | ColorAttachment | TransferSrc | TransferDst })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=9, number_format=1 is not fully supported (vk_format=A2B10G10R10SnormPack32, missing features={ SampledImage | StorageImage | ColorAttachment | TransferSrc | TransferDst | StorageReadWithoutFormat | StorageWriteWithoutFormat })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=9, number_format=5 is not fully supported (vk_format=A2B10G10R10SintPack32, missing features={ SampledImage | StorageImage | ColorAttachment | TransferSrc | TransferDst | StorageReadWithoutFormat | StorageWriteWithoutFormat })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=13, number_format=4 is not fully supported (vk_format=R32G32B32Uint, missing features={ SampledImage | TransferSrc | TransferDst })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=13, number_format=5 is not fully supported (vk_format=R32G32B32Sint, missing features={ SampledImage | TransferSrc | TransferDst })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=13, number_format=7 is not fully supported (vk_format=R32G32B32Sfloat, missing features={ SampledImage | TransferSrc | TransferDst })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=16, number_format=0 is not fully supported (vk_format=R5G6B5UnormPack16, missing features={ StorageImage | StorageReadWithoutFormat | StorageWriteWithoutFormat })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=17, number_format=0 is not fully supported (vk_format=A1R5G5B5UnormPack16, missing features={ StorageImage | StorageReadWithoutFormat | StorageWriteWithoutFormat })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=18, number_format=0 is not fully supported (vk_format=R5G5B5A1UnormPack16, missing features={ StorageImage | ColorAttachment | StorageReadWithoutFormat | StorageWriteWithoutFormat })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:791 CollectImageFormatInfo: Surface format data_format=19, number_format=0 is not fully supported (vk_format=B4G4R4A4UnormPack16, missing features={ StorageImage | ColorAttachment | StorageReadWithoutFormat | StorageWriteWithoutFormat })
+GPU [Render.Vulkan] <Warning> vk_instance.cpp:801 CollectImageFormatInfo: Depth format z_format=1, stencil_format=1 is not fully supported (vk_format=D16UnormS8Uint, missing features={ DepthStencilAttachment })
+GPU: draw preparation workers: 8 (+1 scanner, 32 hardware threads)
+Object motion: off (enable in menu or BB_OBJECT_MOTION=1)
+Upscaler: FSR 3.1 available (off) on scene color before compute shader 000000009a9cf8a9
+Overlay: menu ready (Insert or L3+R3)
+GPU: window and Vulkan presenter ready; SDK 0x02000071, 1726 HLE symbols
+VideoOut: vblank 60 Hz, frame limit 0 FPS
+Patches: 67 writes, 207 bytes applied, 0 pointers rebased
+Guest TCB loads redirected to the TEB TLS slot: 17127
+Mapped 93538364 bytes, 6 segments; applied 237298 relocations
+Starting linked module 0 at image offset 0x56e0000; native bindings=238
+Runtime: application heap API registered
+Module 0 initializer returned 0
+Starting linked module 1 at image offset 0x57c0000; native bindings=238
+Module 1 initializer returned 0
+Entering original x86-64 code at guest offset 0xa0
+Runtime: _init_env returned (verified libc implementation: RET)
+Runtime: direct allocation offset=0x0, size=121634816 bytes, type=0
+Runtime: mapped direct memory 0000001000000000, size=121634816, prot=0x3
+Runtime: semaphore id=1, attr=2, initial=0, max=1
+Runtime: semaphore id=2, attr=2, initial=0, max=1
+Runtime: semaphore id=3, attr=2, initial=0, max=1
+Runtime: semaphore id=4, attr=2, initial=0, max=1
+Runtime: semaphore id=5, attr=2, initial=0, max=1
+Runtime: semaphore id=6, attr=2, initial=0, max=1
+Runtime: semaphore id=7, attr=2, initial=0, max=1
+Runtime: semaphore id=8, attr=2, initial=0, max=1
+Runtime: semaphore id=9, attr=2, initial=0, max=1
+Runtime: semaphore id=10, attr=2, initial=0, max=1
+Runtime: semaphore id=11, attr=2, initial=0, max=1
+Runtime: semaphore id=12, attr=2, initial=0, max=1
+Runtime: semaphore id=13, attr=2, initial=0, max=1
+Runtime: semaphore id=14, attr=2, initial=0, max=1
+Runtime: semaphore id=15, attr=2, initial=0, max=1
+Runtime: semaphore id=16, attr=2, initial=0, max=1
+Runtime: semaphore id=17, attr=2, initial=0, max=1
+Runtime: AppContent host provider loaded; references=1
+Runtime: AppContent initialized; offline base-game profile, no mounted add-ons
+Runtime: AppContent parameter 0 = 3
+Runtime: AppContent parameter 1 = 13
+Runtime: AppContent parameter 2 = 0
+Runtime: AppContent parameter 3 = 0
+Runtime: AppContent parameter 4 = 0
+Runtime: semaphore id=18, attr=1, initial=1, max=1
+Runtime: guest thread 'Core.Logging.BackgroundStrategy' created (stack=65536, prio=700)
+Runtime: UserService initialized (user 1 logged in)
+Runtime: direct allocation offset=0x7400000, size=549453824 bytes, type=0
+Runtime: mapped direct memory 0000001007400000, size=549453824, prot=0x3
+Runtime: direct allocation offset=0x28000000, size=289406976 bytes, type=0
+Runtime: mapped direct memory 0000001028000000, size=289406976, prot=0x3
+Runtime: direct allocation offset=0x39400000, size=159383552 bytes, type=0
+Runtime: mapped direct memory 0000001039400000, size=159383552, prot=0x33
+Runtime: direct allocation offset=0x42c00000, size=2398093312 bytes, type=3
+Runtime: mapped direct memory 0000001042c00000, size=2398093312, prot=0x33
+Runtime: direct allocation offset=0xd1b00000, size=929038336 bytes, type=3
+Runtime: mapped direct memory 00000010d1b00000, size=929038336, prot=0x33
+Runtime: direct allocation offset=0x109100000, size=10485760 bytes, type=0
+Runtime: mapped direct memory 0000001109100000, size=10485760, prot=0x3
+Runtime: direct allocation offset=0x109b00000, size=6291456 bytes, type=0
+Runtime: mapped direct memory 0000001109b00000, size=6291456, prot=0x3
+Runtime: mapped flexible memory 000000110a100000, size=50331648, prot=0x3
+Runtime: direct allocation offset=0x10a100000, size=14680064 bytes, type=0
+Runtime: mapped direct memory 000000110d100000, size=14680064, prot=0x3
+Runtime: mapped flexible memory 000000110df00000, size=85983232, prot=0x3
+Runtime: direct allocation offset=0x10af00000, size=5242880 bytes, type=0
+Runtime: mapped direct memory 0000001113100000, size=5242880, prot=0x33
+Runtime: direct allocation offset=0x10b400000, size=8388608 bytes, type=3
+Runtime: mapped direct memory 0000001113600000, size=8388608, prot=0x33
+Runtime: direct allocation offset=0x10bc00000, size=9437184 bytes, type=0
+Runtime: mapped direct memory 0000001113e00000, size=9437184, prot=0x3
+Runtime: direct allocation offset=0x10c500000, size=310378496 bytes, type=0
+Runtime: mapped direct memory 0000001114700000, size=310378496, prot=0x3
+Runtime: mapped flexible memory 0000001126f00000, size=33554432, prot=0x3
+Runtime: mapped flexible memory 0000001128f00000, size=100663296, prot=0x3
+Runtime: mapped flexible memory 000000112ef00000, size=33554432, prot=0x3
+Runtime: mapped flexible memory 0000001130f00000, size=33554432, prot=0x3
+Runtime: semaphore id=19, attr=1, initial=1, max=1
+Runtime: guest thread 'FD4JobWorker:0' created (stack=131072, prio=700)
+Runtime: semaphore id=20, attr=2, initial=0, max=1
+Runtime: semaphore id=21, attr=2, initial=0, max=1
+Runtime: guest thread 'EzWorkPool_TypeA0' created (stack=65536, prio=700)
+Runtime: guest thread 'EzWorkPool_TypeA1' created (stack=65536, prio=700)
+Runtime: guest thread 'EzWorkPool_TypeA2' created (stack=65536, prio=700)
+Runtime: guest thread 'EzWorkPool_TypeA3' created (stack=65536, prio=700)
+Runtime: semaphore id=22, attr=2, initial=0, max=1
+Runtime: semaphore id=23, attr=2, initial=0, max=1
+Runtime: guest thread 'EzWorkPool_TypeB1' created (stack=65536, prio=700)
+Runtime: guest thread 'EzWorkPool_TypeB2' created (stack=65536, prio=700)
+Runtime: guest thread 'EzWorkPool_TypeB3' created (stack=65536, prio=700)
+Runtime: semaphore id=24, attr=2, initial=0, max=1
+Runtime: semaphore id=25, attr=2, initial=0, max=1
+Runtime: guest thread 'EzWorkPool_TypeC4' created (stack=65536, prio=700)
+Runtime: semaphore id=26, attr=2, initial=0, max=1
+Runtime: semaphore id=27, attr=2, initial=0, max=1
+Runtime: guest thread 'EzWorkPool_TypeD1' created (stack=65536, prio=700)
+Runtime: semaphore id=28, attr=2, initial=0, max=1
+Runtime: guest thread 'MOMainThread' created (stack=65536, prio=700)
+Runtime: Ajm context initialized (ATRAC9 via LibAtrac9)
+Runtime: audio backend wasapi
+Runtime: audio port 0 opened (type 0, 8 ch, float, 256 frames)
+Runtime: audio port 8 opened (type 1, 8 ch, float, 256 frames)
+Runtime: semaphore id=29, attr=1, initial=0, max=65535
+Runtime: semaphore id=30, attr=1, initial=0, max=65535
+Runtime: guest thread 'FMOD mixer thread' created (stack=65536, prio=257)
+Runtime: semaphore id=31, attr=1, initial=0, max=65535
+Runtime: guest thread 'FMOD AudioOut thread' created (stack=65536, prio=256)
+Runtime: semaphore id=32, attr=1, initial=0, max=65535
+Runtime: guest thread 'FMOD stream thread' created (stack=65536, prio=260)
+Runtime: guest thread 'GXRenderThread' created (stack=131072, prio=700)
+Runtime: direct allocation offset=0x11ed00000, size=131072 bytes, type=3
+Runtime: mapped direct memory 0000001132f00000, size=131072, prot=0x33
+Runtime: semaphore id=33, attr=1, initial=0, max=5
+Runtime: guest thread 'GXWorker:1' created (stack=131072, prio=700)
+Runtime: guest thread 'GXWorker:2' created (stack=131072, prio=700)
+Runtime: guest thread 'GXWorker:3' created (stack=131072, prio=700)
+Runtime: guest thread 'GXWorker:4' created (stack=131072, prio=700)
+Runtime: guest thread 'GXWorker:5' created (stack=131072, prio=700)
+Runtime: semaphore id=34, attr=1, initial=232, max=232
+Runtime: guest thread 'Core.Res.PostProcessor_0' created (stack=65536, prio=700)
+Runtime: guest thread 'Core.Res.PostProcessor_1' created (stack=65536, prio=700)
+Runtime: guest thread 'Core.Res.PostProcessor_2' created (stack=65536, prio=700)
+Runtime: guest thread 'Core.Res.CacheableFileLoader' created (stack=65536, prio=700)
+Runtime: guest thread 'Core.Res.FileLoader' created (stack=65536, prio=700)
+Runtime: guest thread 'Core.Res.TaskManager' created (stack=65536, prio=700)
+Runtime: semaphore id=35, attr=1, initial=0, max=1
+Runtime: semaphore id=36, attr=1, initial=0, max=1
+Runtime: semaphore id=37, attr=1, initial=0, max=1
+Runtime: semaphore id=38, attr=1, initial=0, max=1
+Runtime: semaphore id=39, attr=1, initial=0, max=1
+Runtime: semaphore id=40, attr=1, initial=0, max=1
+Runtime: semaphore id=41, attr=1, initial=0, max=1
+Runtime: semaphore id=42, attr=1, initial=0, max=1
+Runtime: semaphore id=43, attr=1, initial=0, max=1
+Runtime: semaphore id=44, attr=1, initial=0, max=1
+Runtime: semaphore id=45, attr=1, initial=0, max=1
+Runtime: semaphore id=46, attr=1, initial=0, max=1
+Runtime: semaphore id=47, attr=1, initial=0, max=12
+Runtime: guest thread 'HavokWorkerThread' created (stack=131072, prio=700)
+Runtime: guest thread 'HavokWorkerThread' created (stack=131072, prio=700)
+Runtime: guest thread 'HavokWorkerThread' created (stack=131072, prio=700)
+Runtime: guest thread 'HavokWorkerThread' created (stack=131072, prio=700)
+Runtime: guest thread 'HavokWorkerThread' created (stack=131072, prio=700)
+Runtime: semaphore id=48, attr=1, initial=0, max=1000
+Runtime: semaphore id=49, attr=1, initial=0, max=1000
+Runtime: semaphore id=50, attr=1, initial=0, max=1000
+Runtime: semaphore id=51, attr=1, initial=0, max=1000
+Runtime: semaphore id=52, attr=1, initial=0, max=1000
+Runtime: semaphore id=53, attr=1, initial=0, max=1000
+Runtime: semaphore id=54, attr=1, initial=0, max=1000
+Runtime: semaphore id=55, attr=1, initial=0, max=1000
+Runtime: semaphore id=56, attr=1, initial=0, max=1000
+Runtime: semaphore id=57, attr=1, initial=0, max=1000
+Runtime: semaphore id=58, attr=1, initial=0, max=1000
+Runtime: semaphore id=59, attr=1, initial=0, max=1000
+Runtime: guest thread 'SpClothVertexUpdate' created (stack=65536, prio=700)
+Runtime: guest thread 'SpClothVertexUpdate' created (stack=65536, prio=700)
+Runtime: guest thread 'SpClothVertexUpdate' created (stack=65536, prio=700)
+Runtime: guest thread 'SpClothVertexUpdate' created (stack=65536, prio=700)
+Runtime: guest thread 'SpClothVertexUpdate' created (stack=65536, prio=700)
+Runtime: guest thread 'SpClothVertexUpdate' created (stack=65536, prio=700)
+Runtime: guest thread 'FaceGenMan' created (stack=65536, prio=700)
+Runtime: system module 0xad loaded (host implementation)
+Runtime: system module 0x83 loaded (host implementation)
+Runtime: PlayGo initialized; 3 chunks, all installed locally
+Runtime: guest thread 'DLUserPreferenceNotifyServiceIm' created (stack=65536, prio=700)
+Runtime: pad opened for user 1 (SDL gamepad or keyboard)
+Runtime: open(/app0/dvdroot_ps4/menu/logo.tpf.dcx) -> not found
+Runtime: system module 0x9d loaded (host implementation)
+Runtime: system module 0x1c loaded (host implementation)
+Runtime: system module 0xb5 loaded (host implementation)
+Runtime: system module 0x19 loaded (host implementation)
+Runtime: system module 0xb2 loaded (host implementation)
+Runtime: guest thread 'NexusRevolution Event' created (stack=65536, prio=700)
+Runtime: UserService initialized (user 1 logged in)
+Runtime: guest thread 'NexusRevolution Socket' created (stack=65536, prio=700)
+Runtime: system module 0x1e loaded (host implementation)
+Runtime: guest thread 'NexusRevolution Main' created (stack=65536, prio=700)
+Runtime: guest thread 'FrpgSaveLoadMan' created (stack=65536, prio=700)
+Runtime: semaphore id=60, attr=1, initial=1, max=1
+Runtime: guest thread 'SLSession' created (stack=65536, prio=700)
+Runtime: guest thread 'CSTrophy::AsyncUpdateThread' created (stack=65536, prio=700)
+UI: native composition 1280x720 (scene 1280x720), independent of FSR history
+Display: host buffer 1280x720 (live)
+Runtime: SystemService: splash screen hidden
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing, read-only)
+Display: host buffer 1280x720 (live)
+Display: host buffer 1280x720 (live)
+Runtime: open(/app0/dvdroot_ps4/parts/wp_a_6010.partsbnd.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/parts/lg_a_9700.partsbnd.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/parts/lg_a_9700_l.partsbnd.dcx) -> not found
+Runtime: semaphore id=61, attr=1, initial=0, max=65535
+Runtime: semaphore id=62, attr=1, initial=0, max=65535
+Runtime: guest thread 'FMOD nonblocking thread (0)' created (stack=65536, prio=265)
+Runtime: semaphore id=63, attr=1, initial=0, max=65535
+Runtime: guest thread 'FMOD file thread' created (stack=65536, prio=265)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing, read-only)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing, read-only)
+Runtime: semaphore id=64, attr=2, initial=0, max=1
+Runtime: semaphore id=65, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=66, attr=2, initial=0, max=1
+Runtime: semaphore id=67, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=68, attr=2, initial=0, max=1
+Runtime: semaphore id=69, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+GPU [Render.Vulkan] <Warning> vk_runtime.cpp:60 SanitizeCopyLayers: Coercing copy source layers 1 and destination layers 2 to minimum.
+GPU [Render.Vulkan] <Warning> vk_runtime.cpp:60 SanitizeCopyLayers: Coercing copy source layers 2 and destination layers 3 to minimum.
+GPU [Render.Vulkan] <Warning> vk_runtime.cpp:60 SanitizeCopyLayers: Coercing copy source layers 3 and destination layers 4 to minimum.
+GPU [Render.Vulkan] <Warning> vk_runtime.cpp:60 SanitizeCopyLayers: Coercing copy source layers 4 and destination layers 5 to minimum.
+GPU [Render.Vulkan] <Warning> vk_runtime.cpp:60 SanitizeCopyLayers: Coercing copy source layers 5 and destination layers 6 to minimum.
+== Stall during rendering at flush 1
+Runtime: open(/app0/dvdroot_ps4/map/m23/m23_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Camera motion: scene render size 1280x720
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: semaphore id=70, attr=2, initial=0, max=1
+Runtime: semaphore id=71, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=72, attr=2, initial=0, max=1
+Runtime: semaphore id=73, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=74, attr=2, initial=0, max=1
+Runtime: semaphore id=75, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+Runtime: open(/app0/dvdroot_ps4/map/m23/m23_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+GPU [Render.Vulkan] <Warning> emit_spirv.cpp:459 operator(): Float32 denorm flushing is not supported by the GPU
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: semaphore id=76, attr=2, initial=0, max=1
+Runtime: semaphore id=77, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=78, attr=2, initial=0, max=1
+Runtime: semaphore id=79, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=80, attr=2, initial=0, max=1
+Runtime: semaphore id=81, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+Runtime: open(/app0/dvdroot_ps4/map/m23/m23_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: trophy 29 unlocked
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+GPU [Render] <Warning> buffer_cache.cpp:425 GetArena: Migrating arena
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: semaphore id=82, attr=2, initial=0, max=1
+Runtime: semaphore id=83, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=84, attr=2, initial=0, max=1
+Runtime: semaphore id=85, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=86, attr=2, initial=0, max=1
+Runtime: semaphore id=87, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+Runtime: open(/app0/dvdroot_ps4/map/m23/m23_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: open(/app0/dvdroot_ps4/map/m28/m28_9999.tpf.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: semaphore id=88, attr=2, initial=0, max=1
+Runtime: semaphore id=89, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=90, attr=2, initial=0, max=1
+Runtime: semaphore id=91, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=92, attr=2, initial=0, max=1
+Runtime: semaphore id=93, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+Runtime: open(/app0/dvdroot_ps4/map/m21/m21_9999.tpf.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: semaphore id=94, attr=2, initial=0, max=1
+Runtime: semaphore id=95, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=96, attr=2, initial=0, max=1
+Runtime: semaphore id=97, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=98, attr=2, initial=0, max=1
+Runtime: semaphore id=99, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+Runtime: open(/app0/dvdroot_ps4/map/m23/m23_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: open(/app0/dvdroot_ps4/map/m24/m24_9999.tpf.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053018.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053090.flver.dcx) -> not found
+Runtime: open(/app0/dvdroot_ps4/map/m24_00_00_00/m24_00_00_00_053053.flver.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: semaphore id=100, attr=2, initial=0, max=1
+Runtime: semaphore id=101, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSChrThread5' created (stack=65536, prio=700)
+Runtime: semaphore id=102, attr=2, initial=0, max=1
+Runtime: semaphore id=103, attr=2, initial=0, max=1
+Runtime: guest thread 'CSChrBackInitialize1' created (stack=65536, prio=700)
+Runtime: semaphore id=104, attr=2, initial=0, max=1
+Runtime: semaphore id=105, attr=2, initial=0, max=1
+Runtime: guest thread 'CSClothThread0' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread1' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread2' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread3' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread4' created (stack=65536, prio=700)
+Runtime: guest thread 'CSClothThread5' created (stack=65536, prio=700)
+Runtime: open(/app0/dvdroot_ps4/map/m21/m21_9999.tpf.dcx) -> not found
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
+Runtime: save data 'SPRJ0005' mounted at /savedata0 (existing)
